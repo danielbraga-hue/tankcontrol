@@ -1,0 +1,1 @@
+ALTER TABLE `contratos` ADD `numeroContrato` varchar(100);
